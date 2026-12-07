@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-07T06:19:19.627820Z",
+  "_captured_run_id": "r_0c4e1771d77a4a9e84773397ebd2e02e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.QUANTILES has 100 observations and 9 variables.",
+    "NOTE: PROC LOGISTIC data=WORK.QUANTILES"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

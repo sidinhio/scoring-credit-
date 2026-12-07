@@ -1,0 +1,187 @@
+                                                   The Jenner System                06:18 Monday, December 7, 2026     1
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.QUANTILES  
+                                      Response Variable          top_degrad_dd_3 
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                   Response Profile                
+                                      Probability modeled is top_degrad_dd_3='0'   
+
+                                    Ordered Value  top_degrad_dd_3  Total Frequency
+                                    -------------  ---------------  ---------------
+                                                1  0                             71
+                                                2  1                             29
+
+                                                Class Level Information                   
+
+                                                                    Design Variables
+                             Class             Value                                      
+                             ----------------  -------------  --------  --------  --------
+                             AGE               < 30 ans              0         0          
+                                               > 60 ans              1         0          
+                                               [30 - 60 ans[         0         1          
+                             dIREVENU_M1       1                     0                    
+                                               2                     1                    
+                             CODSITFAM         0                     0         0         0
+                                               1                     1         0         0
+                                               2                     0         1         0
+                                               3                     0         0         1
+                             dMONTANT_EPARGNE  1                     0         0          
+                                               2                     1         0          
+                                               3                     0         1          
+                             dMNTTOTMVTAFF     1                     0         0          
+                                               2                     1         0          
+                                               3                     0         1          
+                             dSLDFINMMSCPT     1                     0         0          
+                                               2                     1         0          
+                                               3                     0         1          
+                             dMINSOLDE_PAR     1                     0         0          
+                                               2                     1         0          
+                                               3                     0         1          
+                             dANCIENNETE       1                     0         0          
+                                               2                     1         0          
+                                               3                     0         1          
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               122.430                   126.770
+                                  SC                125.036                   160.637
+                                  -2 Log L          120.430                   100.770
+
+                                  R-Square    0.1785  Max-rescaled R-Square    0.2549
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     19.6606        12      0.0738
+                                   Score                16.3716        12      0.1748
+                                   Wald                 12.5784        12      0.4004
+
+                                              Type 3 Analysis of Effects               
+
+                                Effect                  DF  Wald Chi-Square  Pr > ChiSq
+                                ----------------  --------  ---------------  ----------
+                                AGE                      2           3.4614      0.1772
+                                dIREVENU_M1              1           2.7631      0.0965
+                                dMONTANT_EPARGNE         2           1.0865      0.5809
+                                CODSITFAM                0           0.0000           .
+                                dMNTTOTMVTAFF            2           4.7575      0.0927
+                                dSLDFINMMSCPT            1           0.3378      0.5611
+                                dMINSOLDE_PAR            2           3.0421      0.2185
+                                dANCIENNETE              2           0.4257      0.8083
+
+                                        Analysis of Maximum Likelihood Estimates                            
+
+            Parameter                              DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+            ----------------  -------------  --------  --------  --------------  ---------------  ----------
+            Intercept                               1   -0.4520          1.0424           0.1880      0.6646
+            AGE               > 60 ans              1    1.0832          0.7549           2.0589      0.1513
+            AGE               [30 - 60 ans[         1    1.0832          0.6039           3.2179      0.0728
+            dIREVENU_M1       2                     1    1.3012          0.7828           2.7631      0.0965
+            dMONTANT_EPARGNE  2                     1    0.6878          0.7199           0.9128      0.3394
+            dMONTANT_EPARGNE  3                     1    1.0313          1.1251           0.8402      0.3593
+            CODSITFAM         1                     0         0               .                .           .
+            CODSITFAM         2                     0         0               .                .           .
+            CODSITFAM         3                     0         0               .                .           .
+            dMNTTOTMVTAFF     2                     1   -0.3124          1.1835           0.0697      0.7918
+            dMNTTOTMVTAFF     3                     1   -2.0039          1.3600           2.1713      0.1406
+            dSLDFINMMSCPT     2                     0         0               .                .           .
+            dSLDFINMMSCPT     3                     1   -0.7232          1.2444           0.3378      0.5611
+            dMINSOLDE_PAR     2                     1   -0.1184          0.6064           0.0381      0.8453
+            dMINSOLDE_PAR     3                     1    1.5677          0.9537           2.7023      0.1002
+            dANCIENNETE       2                     1    0.3394          0.6584           0.2657      0.6062
+            dANCIENNETE       3                     1    0.3747          0.6489           0.3335      0.5636
+
+                                                 Odds Ratio Estimates                           
+
+                                                                      95% Wald Confidence Limits
+                       Effect                         Point Estimate                            
+                       -----------------------------  --------------  ------------  ------------
+                       AGE > 60 ans vs < 30 ans                2.954         0.673        12.972
+                       AGE [30 - 60 ans[ vs < 30 ans           2.954         0.905         9.648
+                       dIREVENU_M1 2 vs 1                      3.674         0.792        17.037
+                       dMONTANT_EPARGNE 2 vs 1                 1.989         0.485         8.155
+                       dMONTANT_EPARGNE 3 vs 1                 2.805         0.309        25.443
+                       CODSITFAM 1 vs 0                        1.000         1.000         1.000
+                       CODSITFAM 2 vs 0                        1.000         1.000         1.000
+                       CODSITFAM 3 vs 0                        1.000         1.000         1.000
+                       dMNTTOTMVTAFF 2 vs 1                    0.732         0.072         7.442
+                       dMNTTOTMVTAFF 3 vs 1                    0.135         0.009         1.938
+                       dSLDFINMMSCPT 2 vs 1                    1.000         1.000         1.000
+                       dSLDFINMMSCPT 3 vs 1                    0.485         0.042         5.561
+                       dMINSOLDE_PAR 2 vs 1                    0.888         0.271         2.916
+                       dMINSOLDE_PAR 3 vs 1                    4.796         0.740        31.088
+                       dANCIENNETE 2 vs 1                      1.404         0.386         5.102
+                       dANCIENNETE 3 vs 1                      1.455         0.408         5.189
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      75.2  Somers' D     0.527
+                             Percent Discordant      22.5  Gamma         0.539
+                             Percent Tied             2.2  Tau-a         0.219
+                             Pairs                   2059  c             0.763
+
+                                Classification Table
+
+ Prob              Correct                Incorrect                  Percentages
+Level     Event   Non-Event    Event    Non-Event    Correct  Sensitivity  Specificity   Pos Pred   Neg Pred
+-----     -----   ---------    -----    ---------    -------  -----------  -----------  ---------  ---------
+0.160        71           0       29            0       71.0        100.0          0.0       71.0          .
+0.180        70           0       29            1       70.0         98.6          0.0       70.7        0.0
+0.200        70           0       29            1       70.0         98.6          0.0       70.7        0.0
+0.220        70           1       28            1       71.0         98.6          3.4       71.4       50.0
+0.240        70           1       28            1       71.0         98.6          3.4       71.4       50.0
+0.260        70           1       28            1       71.0         98.6          3.4       71.4       50.0
+0.280        69           1       28            2       70.0         97.2          3.4       71.1       33.3
+0.300        66           1       28            5       67.0         93.0          3.4       70.2       16.7
+0.320        66           1       28            5       67.0         93.0          3.4       70.2       16.7
+0.340        66           1       28            5       67.0         93.0          3.4       70.2       16.7
+0.360        66           1       28            5       67.0         93.0          3.4       70.2       16.7
+0.380        65           2       27            6       67.0         91.5          6.9       70.7       25.0
+0.400        65           2       27            6       67.0         91.5          6.9       70.7       25.0
+0.420        64           2       27            7       66.0         90.1          6.9       70.3       22.2
+0.440        64           2       27            7       66.0         90.1          6.9       70.3       22.2
+0.460        64           4       25            7       68.0         90.1         13.8       71.9       36.4
+0.480        61           5       24           10       66.0         85.9         17.2       71.8       33.3
+0.500        59           6       23           12       65.0         83.1         20.7       72.0       33.3
+0.520        59           6       23           12       65.0         83.1         20.7       72.0       33.3
+0.540        58           7       22           13       65.0         81.7         24.1       72.5       35.0
+0.560        56           7       22           15       63.0         78.9         24.1       71.8       31.8
+0.580        52           9       20           19       61.0         73.2         31.0       72.2       32.1
+0.600        51           9       20           20       60.0         71.8         31.0       71.8       31.0
+0.620        48           9       20           23       57.0         67.6         31.0       70.6       28.1
+0.640        48           9       20           23       57.0         67.6         31.0       70.6       28.1
+0.660        46          11       18           25       57.0         64.8         37.9       71.9       30.6
+0.680        42          11       18           29       53.0         59.2         37.9       70.0       27.5
+0.700        37          12       17           34       49.0         52.1         41.4       68.5       26.1
+0.720        36          13       16           35       49.0         50.7         44.8       69.2       27.1
+0.740        32          18       11           39       50.0         45.1         62.1       74.4       31.6
+0.760        29          19       10           42       48.0         40.8         65.5       74.4       31.1
+0.780        29          20        9           42       49.0         40.8         69.0       76.3       32.3
+0.800        28          22        7           43       50.0         39.4         75.9       80.0       33.8
+0.820        28          23        6           43       51.0         39.4         79.3       82.4       34.8
+0.840        28          24        5           43       52.0         39.4         82.8       84.8       35.8
+0.860        28          24        5           43       52.0         39.4         82.8       84.8       35.8
+0.880        24          25        4           47       49.0         33.8         86.2       85.7       34.7
+0.900        20          27        2           51       47.0         28.2         93.1       90.9       34.6
+0.920        14          27        2           57       41.0         19.7         93.1       87.5       32.1
+0.940        10          27        2           61       37.0         14.1         93.1       83.3       30.7
+0.960         9          28        1           62       37.0         12.7         96.6       90.0       31.1
+0.980         8          29        0           63       37.0         11.3        100.0      100.0       31.5
+1.000         0          29        0           71       29.0          0.0        100.0          .       29.0
+

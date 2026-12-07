@@ -1,0 +1,238 @@
+                                                   The Jenner System                06:19 Monday, December 7, 2026     1
+
+                                                   The CORR Procedure
+
+18  Variables:  CCIUAC   CCIUTC   CONB     CONQ     EEC      EEGP     EXVUS    FM1      FM1D82   FSPCAP   FSPCOM   FSPCON   IP       LHUR     LUINC    PW       RCARD    RTRR
+
+
+                                                      Simple Statistics
+
+Variable         N          Mean     Std Dev         Sum       Minimum       Maximum  Label
+
+CCIUAC           5   66388.60000   926.31760      331943   65035.00000   67166.00000  CONSUMER INSTAL CR OUTST'G: AUTOMOBILE,C
+CCIUTC           5  151893.20000  1817.23353      759466  149238.00000  153636.00000  CONSUMER INSTAL CR OUTST'G: TOTAL, COM'L
+CONB             5   47139.40000  1054.65293      235697   45835.00000   48579.00000  CONSTRUCT.PUT IN PLACE: COMM'L & INDUSTR
+CONQ             5   64842.20000  1168.76332      324211   63913.00000   66820.00000  CONSTRUCT.PUT IN PLACE: TOTAL PUBLIC, (M
+EEC              5       6.60720     0.67012    33.03600       5.83700       7.40300  ENERGY CONSUM:TOTAL(QUADRILLION BTU)
+EEGP             5     120.24000     5.67168   601.20000     111.00000     124.40000  GASOLINE:RETAIL PRICE, ALL TYPES (CTS/GA
+EXVUS            5      88.04000     2.47672   440.20000      85.52000      91.09000  WEIGHTED-AVERAGE EXCHANGE VALUE OF U.S.D
+FM1              5     386.42000     3.06545        1932     383.20000     389.80000  MONEY STOCK: M1(CURR,TRAV.CKS,DEM DEP,OT
+FM1D82           5     466.50000    11.34835        2333     452.40000     477.80000  MONEY STOCK: M-1 IN 1982$ (BIL$,SA)(BCD
+FSPCAP           5     119.56200     8.99900   597.81000     110.20000     131.27000  S&P'S COMMON STOCK PRICE INDEX: CAPITAL
+FSPCOM           5     108.31200     4.94921   541.56000     102.97000     115.34000  S&P'S COMMON STOCK PRICE INDEX: COMPOSIT
+FSPCON           5      80.69400     4.21101   403.47000      75.50000      85.09000  S&P'S COMMON STOCK PRICE INDEX: CONSUMER
+IP               5      85.06000     1.59468   425.30000      82.50000      86.20000  INDUSTRIAL PRODUCTION: TOTAL INDEX (1987
+LHUR             5       6.66000     0.53666    33.30000       6.30000       7.50000  UNEMPLOYMENT RATE: ALL WORKERS, 16 YEARS
+LUINC            5     479.80000    92.12600        2399     397.00000     616.00000  AVG WKLY INITIAL CLAIMS,STATE UNEMPLOY.I
+PW               5      87.14000     1.19708   435.70000      85.20000      88.30000  PRODUCER PRICE INDEX: ALL COMMODITIES (8
+RCARD            5       6.91600     1.27557    34.58000       5.32000       8.34000  RETAIL SALES: NEW PASSENGER CARS, DOMEST
+RTRR             5   77830.00000  1252.84436      389150   76613.00000   79407.00000  RETAIL SALES: TOTAL (MIL$,SA)
+
+
+                                                                                                                              Pearson Correlation Coefficients, N = 5
+                                                                                                                                    Prob > |r| under H0: Rho=0
+
+                                                CCIUAC        CCIUTC          CONB          CONQ           EEC          EEGP         EXVUS           FM1        FM1D82        FSPCAP        FSPCOM        FSPCON            IP          LHUR         LUINC            PW         RCARD          RTRR
+
+CCIUAC                                         1.00000       0.99358       0.65313       0.41492       0.94994      -0.71851      -0.27428       0.81204       0.97610       0.78494       0.51647       0.15074       0.96685      -0.98332      -0.99557      -0.78337       0.97227       0.89639
+CONSUMER INSTAL CR OUTST'G: AUTOMOBILE,C                      0.0006        0.2321        0.4873        0.0133        0.1715        0.6552        0.0950        0.0044        0.1158        0.3729        0.8088        0.0072        0.0026        0.0004        0.1170        0.0055        0.0394
+
+CCIUTC                                         0.99358       1.00000       0.68957       0.45394       0.95198      -0.77627      -0.32194       0.74865       0.98175       0.80409       0.54251       0.22038       0.94266      -0.96387      -0.98387      -0.83530       0.98242       0.92113
+CONSUMER INSTAL CR OUTST'G: TOTAL, COM'L        0.0006                      0.1977        0.4425        0.0125        0.1227        0.5973        0.1454        0.0030        0.1010        0.3448        0.7217        0.0163        0.0082        0.0025        0.0782        0.0028        0.0263
+
+CONB                                           0.65313       0.68957       1.00000       0.74047       0.81993      -0.92012      -0.88620       0.38371       0.79610       0.87265       0.80358       0.80678       0.44164      -0.51552      -0.60909      -0.85752       0.80803       0.91668
+CONSTRUCT.PUT IN PLACE: COMM'L & INDUSTR        0.2321        0.1977                      0.1524        0.0892        0.0268        0.0453        0.5237        0.1071        0.0535        0.1014        0.0990        0.4565        0.3740        0.2755        0.0632        0.0980        0.0285
+
+CONQ                                           0.41492       0.45394       0.74047       1.00000       0.65598      -0.81841      -0.54018      -0.00226       0.49735       0.35697       0.20057       0.49745       0.25349      -0.33902      -0.32924      -0.81251       0.56685       0.63986
+CONSTRUCT.PUT IN PLACE: TOTAL PUBLIC, (M        0.4873        0.4425        0.1524                      0.2293        0.0903        0.3473        0.9971        0.3939        0.5553        0.7463        0.3938        0.6807        0.5768        0.5885        0.0947        0.3190        0.2449
+
+EEC                                            0.94994       0.95198       0.81993       0.65598       1.00000      -0.85079      -0.47090       0.70681       0.97297       0.80941       0.56191       0.33877       0.85788      -0.90160      -0.92144      -0.88686       0.98564       0.96032
+ENERGY CONSUM:TOTAL(QUADRILLION BTU)            0.0133        0.0125        0.0892        0.2293                      0.0676        0.4234        0.1820        0.0053        0.0970        0.3242        0.5771        0.0629        0.0365        0.0261        0.0449        0.0021        0.0094
+
+EEGP                                          -0.71851      -0.77627      -0.92012      -0.81841      -0.85079       1.00000       0.70719      -0.27039      -0.81715      -0.76758      -0.61364      -0.68111      -0.53491       0.60518       0.66183       0.98506      -0.85254      -0.92337
+GASOLINE:RETAIL PRICE, ALL TYPES (CTS/GA        0.1715        0.1227        0.0268        0.0903        0.0676                      0.1816        0.6600        0.0912        0.1297        0.2710        0.2055        0.3530        0.2795        0.2237        0.0022        0.0665        0.0252
+
+EXVUS                                         -0.27428      -0.32194      -0.88620      -0.54018      -0.47090       0.70719       1.00000      -0.10744      -0.47647      -0.75060      -0.85344      -0.96982      -0.02741       0.10044       0.23926       0.57752      -0.47336      -0.65699
+WEIGHTED-AVERAGE EXCHANGE VALUE OF U.S.D        0.6552        0.5973        0.0453        0.3473        0.4234        0.1816                      0.8635        0.4171        0.1438        0.0659        0.0063        0.9651        0.8723        0.6983        0.3079        0.4206        0.2283
+
+FM1                                            0.81204       0.74865       0.38371      -0.00226       0.70681      -0.27039      -0.10744       1.00000       0.76442       0.65908       0.47849      -0.09051       0.85069      -0.83521      -0.85017      -0.31911       0.71789       0.61313
+MONEY STOCK: M1(CURR,TRAV.CKS,DEM DEP,OT        0.0950        0.1454        0.5237        0.9971        0.1820        0.6600        0.8635                      0.1323        0.2263        0.4149        0.8849        0.0677        0.0783        0.0680        0.6007        0.1721        0.2715
+
+FM1D82                                         0.97610       0.98175       0.79610       0.49735       0.97297      -0.81715      -0.47647       0.76442       1.00000       0.88853       0.66704       0.35856       0.88993      -0.92116      -0.96444      -0.84708       0.99557       0.96785
+MONEY STOCK: M-1 IN 1982$ (BIL$,SA)(BCD         0.0044        0.0030        0.1071        0.3939        0.0053        0.0912        0.4171        0.1323                      0.0439        0.2187        0.5534        0.0431        0.0263        0.0080        0.0701        0.0004        0.0069
+
+FSPCAP                                         0.78494       0.80409       0.87265       0.35697       0.80941      -0.76758      -0.75060       0.65908       0.88853       1.00000       0.93446       0.65786       0.63338      -0.66984      -0.78488      -0.72143       0.86025       0.91614
+S&P'S COMMON STOCK PRICE INDEX: CAPITAL         0.1158        0.1010        0.0535        0.5553        0.0970        0.1297        0.1438        0.2263        0.0439                      0.0199        0.2275        0.2513        0.2161        0.1158        0.1689        0.0614        0.0288
+
+FSPCOM                                         0.51647       0.54251       0.80358       0.20057       0.56191      -0.61364      -0.85344       0.47849       0.66704       0.93446       1.00000       0.79217       0.33625      -0.37195      -0.52489      -0.51482       0.62486       0.73794
+S&P'S COMMON STOCK PRICE INDEX: COMPOSIT        0.3729        0.3448        0.1014        0.7463        0.3242        0.2710        0.0659        0.4149        0.2187        0.0199                      0.1101        0.5801        0.5376        0.3638        0.3747        0.2597        0.1546
+
+FSPCON                                         0.15074       0.22038       0.80678       0.49745       0.33877      -0.68111      -0.96982      -0.09051       0.35856       0.65786       0.79217       1.00000      -0.10235       0.03106      -0.11224      -0.54627       0.36197       0.56213
+S&P'S COMMON STOCK PRICE INDEX: CONSUMER        0.8088        0.7217        0.0990        0.3938        0.5771        0.2055        0.0063        0.8849        0.5534        0.2275        0.1101                      0.8699        0.9605        0.8574        0.3408        0.5494        0.3240
+
+IP                                             0.96685       0.94266       0.44164       0.25349       0.85788      -0.53491      -0.02741       0.85069       0.88993       0.63338       0.33625      -0.10235       1.00000      -0.99557      -0.97600      -0.63281       0.88136       0.75357
+INDUSTRIAL PRODUCTION: TOTAL INDEX (1987        0.0072        0.0163        0.4565        0.6807        0.0629        0.3530        0.9651        0.0677        0.0431        0.2513        0.5801        0.8699                      0.0004        0.0044        0.2519        0.0482        0.1413
+
+LHUR                                          -0.98332      -0.96387      -0.51552      -0.33902      -0.90160       0.60518       0.10044      -0.83521      -0.92116      -0.66984      -0.37195       0.03106      -0.99557       1.00000       0.98483       0.69581      -0.91769      -0.80450
+UNEMPLOYMENT RATE: ALL WORKERS, 16 YEARS        0.0026        0.0082        0.3740        0.5768        0.0365        0.2795        0.8723        0.0783        0.0263        0.2161        0.5376        0.9605        0.0004                      0.0022        0.1919        0.0280        0.1007
+
+LUINC                                         -0.99557      -0.98387      -0.60909      -0.32924      -0.92144       0.66183       0.23926      -0.85017      -0.96444      -0.78488      -0.52489      -0.11224      -0.97600       0.98483       1.00000       0.72777      -0.95254      -0.86797
+AVG WKLY INITIAL CLAIMS,STATE UNEMPLOY.I        0.0004        0.0025        0.2755        0.5885        0.0261        0.2237        0.6983        0.0680        0.0080        0.1158        0.3638        0.8574        0.0044        0.0022                      0.1634        0.0123        0.0564
+
+PW                                            -0.78337      -0.83530      -0.85752      -0.81251      -0.88686       0.98506       0.57752      -0.31911      -0.84708      -0.72143      -0.51482      -0.54627      -0.63281       0.69581       0.72777       1.00000      -0.88693      -0.92123
+PRODUCER PRICE INDEX: ALL COMMODITIES (8        0.1170        0.0782        0.0632        0.0947        0.0449        0.0022        0.3079        0.6007        0.0701        0.1689        0.3747        0.3408        0.2519        0.1919        0.1634                      0.0449        0.0262
+
+RCARD                                          0.97227       0.98242       0.80803       0.56685       0.98564      -0.85254      -0.47336       0.71789       0.99557       0.86025       0.62486       0.36197       0.88136      -0.91769      -0.95254      -0.88693       1.00000       0.97401
+RETAIL SALES: NEW PASSENGER CARS, DOMEST        0.0055        0.0028        0.0980        0.3190        0.0021        0.0665        0.4206        0.1721        0.0004        0.0614        0.2597        0.5494        0.0482        0.0280        0.0123        0.0449                      0.0050
+
+RTRR                                           0.89639       0.92113       0.91668       0.63986       0.96032      -0.92337      -0.65699       0.61313       0.96785       0.91614       0.73794       0.56213       0.75357      -0.80450      -0.86797      -0.92123       0.97401       1.00000
+RETAIL SALES: TOTAL (MIL$,SA)                   0.0394        0.0263        0.0285        0.2449        0.0094        0.0252        0.2283        0.2715        0.0069        0.0288        0.1546        0.3240        0.1413        0.1007        0.0564        0.0262        0.0050
+
+                                                   The Jenner System                06:19 Monday, December 7, 2026     2
+
+
+------------------------------------------------------------------------
+%NRSTR(%NRSTR(line "CCIUAC: CONSUMER INSTAL CR OUTST'G: AUTOMOBILE,C"));
+%NRSTR(%NRSTR(line "CCIUTC: CONSUMER INSTAL CR OUTST'G: TOTAL, COM'L"));
+%NRSTR(%NRSTR(line "CONB: CONSTRUCT.PUT IN PLACE: COMM'L & INDUSTR"));
+%NRSTR(%NRSTR(line "CONQ: CONSTRUCT.PUT IN PLACE: TOTAL PUBLIC, (M"));
+%NRSTR(%NRSTR(line "EEC: ENERGY CONSUM:TOTAL(QUADRILLION BTU)"));
+%NRSTR(%NRSTR(line "EEGP: GASOLINE:RETAIL PRICE, ALL TYPES (CTS/GA"));
+%NRSTR(%NRSTR(line "EXVUS: WEIGHTED-AVERAGE EXCHANGE VALUE OF U.S.D"));
+%NRSTR(%NRSTR(line "FM1: MONEY STOCK: M1(CURR,TRAV.CKS,DEM DEP,OT"));
+%NRSTR(%NRSTR(line "FM1D82: MONEY STOCK: M-1 IN 1982$ (BIL$,SA)(BCD"));
+%NRSTR(%NRSTR(line "FSPCAP: S&P'S COMMON STOCK PRICE INDEX: CAPITAL"));
+%NRSTR(%NRSTR(line "FSPCOM: S&P'S COMMON STOCK PRICE INDEX: COMPOSIT"));
+%NRSTR(%NRSTR(line "FSPCON: S&P'S COMMON STOCK PRICE INDEX: CONSUMER"));
+%NRSTR(%NRSTR(line "IP: INDUSTRIAL PRODUCTION: TOTAL INDEX (1987"));
+%NRSTR(%NRSTR(line "LHUR: UNEMPLOYMENT RATE: ALL WORKERS, 16 YEARS"));
+%NRSTR(%NRSTR(line "LUINC: AVG WKLY INITIAL CLAIMS,STATE UNEMPLOY.I"));
+%NRSTR(%NRSTR(line "PW: PRODUCER PRICE INDEX: ALL COMMODITIES (8"));
+%NRSTR(%NRSTR(line "RCARD: RETAIL SALES: NEW PASSENGER CARS, DOMEST"));
+%NRSTR(%NRSTR(line "RTRR: RETAIL SALES: TOTAL (MIL$,SA)"));
+
+                                                   The Jenner System                06:19 Monday, December 7, 2026     3
+
+
+
+                                                         CCIUAC
+                                                         CCIUTC
+                                                         CONB
+                                                         CONQ
+                                                         EEC
+                                                         EEGP
+                                                         EXVUS
+                                                         FM1
+                                                         FM1D82
+                                                         FSPCAP
+                                                         FSPCOM
+                                                         FSPCON
+                                                         IP
+                                                         LHUR
+                                                         LUINC
+                                                         PW
+                                                         RCARD
+                                                         RTRR
+
+CCIUAC: CONSUMER INSTAL CR OUTST'G: AUTOMOBILE,C
+CCIUTC: CONSUMER INSTAL CR OUTST'G: TOTAL, COM'L
+CONB: CONSTRUCT.PUT IN PLACE: COMM'L & INDUSTR
+CONQ: CONSTRUCT.PUT IN PLACE: TOTAL PUBLIC, (M
+EEC: ENERGY CONSUM:TOTAL(QUADRILLION BTU)
+EEGP: GASOLINE:RETAIL PRICE, ALL TYPES (CTS/GA
+EXVUS: WEIGHTED-AVERAGE EXCHANGE VALUE OF U.S.D
+FM1: MONEY STOCK: M1(CURR,TRAV.CKS,DEM DEP,OT
+FM1D82: MONEY STOCK: M-1 IN 1982$ (BIL$,SA)(BCD
+FSPCAP: S&P'S COMMON STOCK PRICE INDEX: CAPITAL
+FSPCOM: S&P'S COMMON STOCK PRICE INDEX: COMPOSIT
+FSPCON: S&P'S COMMON STOCK PRICE INDEX: CONSUMER
+IP: INDUSTRIAL PRODUCTION: TOTAL INDEX (1987
+LHUR: UNEMPLOYMENT RATE: ALL WORKERS, 16 YEARS
+LUINC: AVG WKLY INITIAL CLAIMS,STATE UNEMPLOY.I
+PW: PRODUCER PRICE INDEX: ALL COMMODITIES (8
+RCARD: RETAIL SALES: NEW PASSENGER CARS, DOMEST
+RTRR: RETAIL SALES: TOTAL (MIL$,SA)
+
+                                                   The Jenner System                06:19 Monday, December 7, 2026     4
+
+  CCIUA  CCIUT                                            FM1D8  FSPCA  FSPCO  FSPCO
+      C      C   CONB   CONQ    EEC   EEGP  EXVUS    FM1      2      P      M      N     IP   LHUR  LUINC     PW  RCARD
+    .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .
+   0.99    .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .
+   0.65   0.69    .      .      .      .      .      .      .      .      .      .      .      .      .      .      .
+   0.41   0.45   0.74    .      .      .      .      .      .      .      .      .      .      .      .      .      .
+   0.95   0.95   0.82   0.66    .      .      .      .      .      .      .      .      .      .      .      .      .
+  -0.72  -0.78  -0.92  -0.82  -0.85    .      .      .      .      .      .      .      .      .      .      .      .
+  -0.27  -0.32  -0.89  -0.54  -0.47   0.71    .      .      .      .      .      .      .      .      .      .      .
+   0.81   0.75   0.38  -0.00   0.71  -0.27  -0.11    .      .      .      .      .      .      .      .      .      .
+   0.98   0.98   0.80   0.50   0.97  -0.82  -0.48   0.76    .      .      .      .      .      .      .      .      .
+   0.78   0.80   0.87   0.36   0.81  -0.77  -0.75   0.66   0.89    .      .      .      .      .      .      .      .
+   0.52   0.54   0.80   0.20   0.56  -0.61  -0.85   0.48   0.67   0.93    .      .      .      .      .      .      .
+   0.15   0.22   0.81   0.50   0.34  -0.68  -0.97  -0.09   0.36   0.66   0.79    .      .      .      .      .      .
+   0.97   0.94   0.44   0.25   0.86  -0.53  -0.03   0.85   0.89   0.63   0.34  -0.10    .      .      .      .      .
+  -0.98  -0.96  -0.52  -0.34  -0.90   0.61   0.10  -0.84  -0.92  -0.67  -0.37   0.03  -1.00    .      .      .      .
+  -1.00  -0.98  -0.61  -0.33  -0.92   0.66   0.24  -0.85  -0.96  -0.78  -0.52  -0.11  -0.98   0.98    .      .      .
+  -0.78  -0.84  -0.86  -0.81  -0.89   0.99   0.58  -0.32  -0.85  -0.72  -0.51  -0.55  -0.63   0.70   0.73    .      .
+   0.97   0.98   0.81   0.57   0.99  -0.85  -0.47   0.72   1.00   0.86   0.62   0.36   0.88  -0.92  -0.95  -0.89    .
+   0.90   0.92   0.92   0.64   0.96  -0.92  -0.66   0.61   0.97   0.92   0.74   0.56   0.75  -0.80  -0.87  -0.92   0.97
+
+CCIUAC: CONSUMER INSTAL CR OUTST'G: AUTOMOBILE,C
+CCIUTC: CONSUMER INSTAL CR OUTST'G: TOTAL, COM'L
+CONB: CONSTRUCT.PUT IN PLACE: COMM'L & INDUSTR
+CONQ: CONSTRUCT.PUT IN PLACE: TOTAL PUBLIC, (M
+EEC: ENERGY CONSUM:TOTAL(QUADRILLION BTU)
+EEGP: GASOLINE:RETAIL PRICE, ALL TYPES (CTS/GA
+EXVUS: WEIGHTED-AVERAGE EXCHANGE VALUE OF U.S.D
+FM1: MONEY STOCK: M1(CURR,TRAV.CKS,DEM DEP,OT
+FM1D82: MONEY STOCK: M-1 IN 1982$ (BIL$,SA)(BCD
+FSPCAP: S&P'S COMMON STOCK PRICE INDEX: CAPITAL
+FSPCOM: S&P'S COMMON STOCK PRICE INDEX: COMPOSIT
+FSPCON: S&P'S COMMON STOCK PRICE INDEX: CONSUMER
+IP: INDUSTRIAL PRODUCTION: TOTAL INDEX (1987
+LHUR: UNEMPLOYMENT RATE: ALL WORKERS, 16 YEARS
+LUINC: AVG WKLY INITIAL CLAIMS,STATE UNEMPLOY.I
+PW: PRODUCER PRICE INDEX: ALL COMMODITIES (8
+RCARD: RETAIL SALES: NEW PASSENGER CARS, DOMEST
+RTRR: RETAIL SALES: TOTAL (MIL$,SA)
+
+                                                   The Jenner System                06:19 Monday, December 7, 2026     5
+
+
+                                                           RTRR
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+                                                            .
+
+CCIUAC: CONSUMER INSTAL CR OUTST'G: AUTOMOBILE,C
+CCIUTC: CONSUMER INSTAL CR OUTST'G: TOTAL, COM'L
+CONB: CONSTRUCT.PUT IN PLACE: COMM'L & INDUSTR
+CONQ: CONSTRUCT.PUT IN PLACE: TOTAL PUBLIC, (M
+EEC: ENERGY CONSUM:TOTAL(QUADRILLION BTU)
+EEGP: GASOLINE:RETAIL PRICE, ALL TYPES (CTS/GA
+EXVUS: WEIGHTED-AVERAGE EXCHANGE VALUE OF U.S.D
+FM1: MONEY STOCK: M1(CURR,TRAV.CKS,DEM DEP,OT
+FM1D82: MONEY STOCK: M-1 IN 1982$ (BIL$,SA)(BCD
+FSPCAP: S&P'S COMMON STOCK PRICE INDEX: CAPITAL
+FSPCOM: S&P'S COMMON STOCK PRICE INDEX: COMPOSIT
+FSPCON: S&P'S COMMON STOCK PRICE INDEX: CONSUMER
+IP: INDUSTRIAL PRODUCTION: TOTAL INDEX (1987
+LHUR: UNEMPLOYMENT RATE: ALL WORKERS, 16 YEARS
+LUINC: AVG WKLY INITIAL CLAIMS,STATE UNEMPLOY.I
+PW: PRODUCER PRICE INDEX: ALL COMMODITIES (8
+RCARD: RETAIL SALES: NEW PASSENGER CARS, DOMEST
+RTRR: RETAIL SALES: TOTAL (MIL$,SA)
