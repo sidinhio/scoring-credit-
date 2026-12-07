@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-12-07T06:19:19.628962Z",
+  "_captured_run_id": "r_5e1f33b366554ecb8db61105e285beb8",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: PROC CORR data=SASHELP.CITIMON",
+    "NOTE: There were 18 observations read from the data set WORK.CORRMTX.",
+    "NOTE: There were 18 observations read from the data set WORK.CORRMTX2."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ]
+}

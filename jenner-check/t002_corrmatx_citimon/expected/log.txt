@@ -1,0 +1,112 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          %macro corrmatx(libnamex=, dsname=, vars=, savpath=, savfile=CORRMATX, hight=.5,
+5          medt=0, lowt=0);
+6          options missing='';
+7          %let cmvarn = %sysfunc(countw(&vars));
+8          %local i;
+9          proc corr data = &libnamex..&dsname outp=corrmtx nomiss;
+10         var &vars;
+11         run;
+12         proc template;
+13         define style corrmatx;
+14          style table / borderwidth=10;
+15         end;
+16         run;
+17         * suppress titles and footnotes;
+18         title; footnote;
+19         data corrmtx2;
+20         set corrmtx (where=(_type_='CORR'));
+21         halfmatflg+1;
+22         array deletes(&cmvarn) &vars;
+23         do i = 1 to &cmvarn;
+24         if halfmatflg =< i then deletes(i) = .;
+25         end;
+26         drop halfmatflg i;
+27         format &vars 5.2;
+28         run;
+29         proc format;
+30         value corrfmtx
+31         low - -&hight, &hight - high = 'red'
+32         %if &medt ne 0 %then %do;
+33         -&hight< - -&medt, &medt -< &hight = 'orange' %end;
+34         %if &lowt ne 0 %then %do;
+35         -&medt< - -&lowt, &lowt -< &medt = 'yellow'; %end;
+36         run;
+37         proc sql;
+38         select '%NRSTR(%NRSTR(' || 'line "' || trim(name) || ': ' || trim(label) || '"));'
+39         into :legend separated by ' '
+40         from dictionary.columns
+41         where libname=%UPCASE("&libnamex") and memname=%UPCASE("&dsname")
+42         and name in (
+43         %do i = 1 %to &cmvarn;
+44         "%scan(&vars, &i) "
+45         %end;
+46         );
+47         quit;
+48
+49
+50
+51         ods html file = "&savpath\&savfile..xls"
+52         headtext="<style> td {mso-number-format:\@} </style>" style=corrmatx;
+53         proc report data = corrmtx2
+54         style(header)={htmlstyle="mso-rotate:90; height:50pt"};
+55         column _name_ &vars;
+56         define _name_ / display '' style=[font_weight=bold];
+57         %do i = 1 %to &cmvarn;
+58         define %scan(&vars, &i) / display " %scan(&vars, &i)" style=[background=corrfmtx.];
+59         %end;
+60         compute after / style=[just=left];
+61         line ' ';
+62         &legend
+63         endcomp;
+64         run;
+65         ods html close;
+66         options missing='.'; /* restore default */
+67         %mend corrmatx;
+68
+69
+70         %corrmatx(libnamex=SASHELP,
+71          dsname=CITIMON,
+72          vars=CCIUAC CCIUTC CONB CONQ EEC EEGP EXVUS FM1 FM1D82 FSPCAP FSPCOM
+73          FSPCON IP LHUR LUINC PW RCARD RTRR,
+74          savpath=.,
+75          savfile=topic4,
+76          hight=.9, medt=.8, lowt=.7)
+NOTE: PROC CORR data=SASHELP.CITIMON
+
+NOTE: Output dataset written to: WORK.CORRMTX
+NOTE: STYLE 'corrmatx' has been saved to: SASUSER.TEMPLAT
+NOTE: DATA WORK.CORRMTX2
+
+
+NOTE: There were 18 observations read from the data set WORK.CORRMTX.
+      WHERE _type_='CORR';
+NOTE: The data set WORK.CORRMTX2 has 18 observations and 20 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT corrfmtx defined (6 ranges).
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+WARNING: Apparent symbolic reference P not resolved.
+WARNING: Apparent symbolic reference P not resolved.
+WARNING: Apparent symbolic reference P not resolved.
+NOTE: ODS HTML: Destination opened (file=.\topic4.xls).
+WARNING: Apparent symbolic reference P not resolved.
+WARNING: Apparent symbolic reference P not resolved.
+WARNING: Apparent symbolic reference P not resolved.
+NOTE: PROC REPORT data=WORK.CORRMTX2
+
+
+NOTE: There were 18 observations read from the data set WORK.CORRMTX2.
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS HTML: Output written to /tmp/work/r_5e1f33b366554ecb8db61105e285beb8/.\topic4.xls.
+NOTE: Option MISSING changed to ..

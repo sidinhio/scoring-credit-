@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_corrmatx_citimon",
+  "source_file": "Correlation.sas",
+  "source_blob_sha": "36d7b078d02b2f171bb65e29c67fb9a370d026f9",
+  "source_commit": "318f6771e6b82830ade7a50d517da7c3e655bd9c",
+  "notes": "Macro corrmatx and its first call (SASHELP.CITIMON); savpath changed from C:\\SAS\\NESUG to . ; the second call (reads work.Base, not in repo) omitted."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_format_brice_logistic",
+  "source_file": "Format_Brice.sas",
+  "source_blob_sha": "23f99a8d9d6df2e4ed3e4196f2e30c4887defad3",
+  "source_commit": "318f6771e6b82830ade7a50d517da7c3e655bd9c",
+  "notes": "Format_Brice.sas unmodified; autoexec supplies the AGEformatN/REVENUformat/... formats copied from Format_V2.sas and a 100-row deterministic stand-in for the quantiles table."
+}
